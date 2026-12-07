@@ -1,2 +1,2 @@
-# LifeLARP-Isabella
-Offline life simulation and educational arcade PWA.
+# LifeLARP — Isabella Edition
+Upload the five application files to the root of a GitHub repository named LifeLARP-Isabella. Enable Pages from the main branch, root folder. Open the resulting HTTPS site on iPad Safari while connected. Reload once, then use Share > Add to Home Screen. Test in airplane mode before traveling. Local browser storage may be cleared by the device; export JSON backups. No external services or accounts are used by gameplay. All stories and career outcomes are fictional.
